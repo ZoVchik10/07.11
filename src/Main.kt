@@ -75,6 +75,6 @@ fun showStats(manager: TaskManager) {
 fun showTasks(tasks: List<Task>) {
     if (tasks.isEmpty()) println("Задачи не найдены")
     tasks.forEach { task ->
-        println("${task.id}. [${if (task.isCompleted) "✓" else " "}] ${task.title} (${task.category}, ${task.priority}, до ${task.dueDate})")
+        println("${task.id}. [${if (task.isCompleted) "+" else "-"}] ${task.title} (${task.category}, ${task.priority}, до ${task.dueDate})")
     }
 }

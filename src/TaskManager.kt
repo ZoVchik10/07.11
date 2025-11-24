@@ -53,8 +53,8 @@ class TaskManager {
     private fun loadTasks() {
         if (file.exists()) {
             file.readLines().forEach { line ->
-                line.split("|").let { parts ->
-                    if (parts.size == 8) {
+                line.split("||").let { parts ->
+                    if (parts.size == 7) {
                         tasks.add(Task(
                             parts[0].toInt(),
                             parts[1],
